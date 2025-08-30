@@ -13,6 +13,10 @@ class ContaBancaria{
         $this->saldo = $saldo;
     }       
 
+    public function getSaldo(){
+        return $this->saldo;
+    }
+
     public function depositar(float $valor): void{
         $this->saldo +=$valor;
     }
